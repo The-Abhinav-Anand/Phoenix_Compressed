@@ -1,0 +1,21 @@
+# build output
+phoenix
+phoenix.exe
+*.o
+*.obj
+build/
+tests/unit
+tests/unit.exe
+tests/selfheal
+tests/selfheal.exe
+tests/tools
+tests/tools.exe
+tests/tmp/
+
+# files made while trying Phoenix out
+*.phx
+*.part
+*-damaged
+restored*
+heat*.html
+demo/out/
