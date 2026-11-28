@@ -89,6 +89,7 @@ static size_t compress_to(const uint8_t *x, size_t n, int recovery, int block_lo
     size_t m = 0;
     uint8_t *p;
     write_file(TMP_IN, x, n);
+    memset(&o, 0, sizeof o);
     o.level = level;
     o.block_log2 = block_log2;
     o.recovery = recovery;
