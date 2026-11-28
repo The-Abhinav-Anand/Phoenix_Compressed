@@ -18,6 +18,10 @@ HDRS    = $(wildcard src/*.h)
 ifeq ($(OS),Windows_NT)
   EXE    = .exe
   CFLAGS += -D__USE_MINGW_ANSI_STDIO=1
+  # MinGW has gcc but often no "cc"
+  ifeq ($(origin CC),default)
+    CC = gcc
+  endif
 endif
 
 all: phoenix$(EXE)
