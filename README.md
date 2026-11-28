@@ -292,8 +292,8 @@ block is credited above.
 
 Data Structures & Algorithms lab project.
 
-Abhinav Anand
-Arnav Agrawal
+- Abhinav Anand
+- Arnav Agrawal
 
 Licensed under the MIT License (see [LICENSE](LICENSE)). `samples/alice29.txt`
 is *Alice's Adventures in Wonderland* (Lewis Carroll, 1865, public domain) from the
