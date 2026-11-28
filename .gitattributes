@@ -1,0 +1,7 @@
+# keep the demo files byte-for-byte (the README numbers depend on them)
+samples/* binary
+*.png binary
+*.bmp binary
+# scripts with the line endings their shells expect
+*.sh text eol=lf
+*.bat text eol=crlf
